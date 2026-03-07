@@ -18,6 +18,7 @@ The goal of this project is to clean raw spreadsheet data, visualize production 
 
 ## Project Structure
 
+```
 ConcreteAI/
 │
 ├── main.py # Entry point of the program
@@ -29,7 +30,7 @@ ConcreteAI/
 │
 └── data/
 └── costs3.xlsx # Cement production dataset
-
+```
 
 ---
 
