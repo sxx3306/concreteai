@@ -102,12 +102,16 @@ All visualizations are generated using **Matplotlib**.
 
 ```bash
 git clone https://github.com/yourusername/concreteai.git
-
+```
 2. Install dependencies
+```
 pip install pandas numpy matplotlib scikit-learn
+```
 
 3. Run the project
+```
 python main.py
+```
 
 Future Improvements
 
