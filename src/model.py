@@ -3,7 +3,7 @@ from sklearn.linear_model import Ridge
 from sklearn.pipeline import make_pipeline
 import numpy as np
 
-def main():
+def linear_regression():
     ds = pd.read_excel('src/data/main/edited_data.xlsx')
     ds_data = ds.drop(['Production / Monthly Tons of Cement', 'Unnamed: 0'], axis=1)
     ds_targets = ds['Production / Monthly Tons of Cement']
@@ -26,6 +26,6 @@ def main():
     return coeffs, model
 
 if __name__ == '__main__':
-    coeffs, model = main()
+    coeffs, model = linear_regression()
     print(coeffs)
     print(model)
